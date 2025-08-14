@@ -1,7 +1,7 @@
 :root {
   --radius: 10px;
   --font-size-content: 1.3rem;
-  --font-size-nav: 1.3rem;
+  --font-size-nav: 1rem;
 }
 
 * {
@@ -48,22 +48,28 @@ body {
   display: flex;
 }
 
-.tabs-nav-item {
+.tabs {
   flex: 1;
   display: flex;
   justify-content: center;
   align-items: center;
   height: 50px;
   font-size: var(--font-size-nav);
-  color: white;
+  letter-spacing: 0.25rem;
+  color: black;
   background-color: #5d98f1;
   transition: background-color 0.4s;
   cursor: pointer;
 }
 
-.tabs-nav-item:hover {
-  background-color: crimson;
+.tabs.active {
+  background-color: lemonchiffon;
 }
+
+.tabs:hover:not(.active) {
+  background-color: #E93B81;
+}
+
 
 /* TABS CONTENT */
 .tab-content {
@@ -71,14 +77,25 @@ body {
   color: gray;
 }
 
-.tab-content h2 {
+.content {
+  display: none;
+}
+
+.content.active {
+  display: block;
+}
+
+.content h2 {
   margin-bottom: 17px;
 }
 
-.tab-content p {
+.content p {
   font-size: var(--font-size-content);
   line-height: 1.4;
 }
+
+
+
 
 /* ======= RESPONSIVE ======= */
 @media (max-width: 900px) {
