@@ -29,7 +29,7 @@ body {
 /* ======= IMAGE SIDE ======= */
 .image-side {
   flex: 1;
-  background-image: url(../../../Pictures/Wallpaper/yohan-marion-F2h96GNR8AY-unsplash.jpg);
+  background-image: url(img/nature.jpg);
   background-size: cover;
   background-position: center;
   border-radius: var(--radius);
@@ -38,7 +38,7 @@ body {
 /* ======= PANEL SIDE ======= */
 .panel-side {
   flex: 1;
-  background-color: lemonchiffon;
+  background-color: #ffe5e2;
   border-radius: var(--radius);
   overflow: hidden;
 }
@@ -63,13 +63,12 @@ body {
 }
 
 .tabs.active {
-  background-color: lemonchiffon;
+  background-color: #ffe5e2;
 }
 
 .tabs:hover:not(.active) {
-  background-color: #E93B81;
+  background-color: #e93b81;
 }
-
 
 /* TABS CONTENT */
 .tab-content {
@@ -93,9 +92,6 @@ body {
   font-size: var(--font-size-content);
   line-height: 1.4;
 }
-
-
-
 
 /* ======= RESPONSIVE ======= */
 @media (max-width: 900px) {

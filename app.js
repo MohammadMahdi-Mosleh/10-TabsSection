@@ -1,17 +1,20 @@
-"use strict";
 ///// VARIABLES /////
-const panelSide = document.querySelector(".panel-side");
-const tabs = document.querySelectorAll(".tab");
-const contents = document.querySelectorAll(".content");
-const imageSide = document.querySelector(".image-side");
+var panelSide = document.querySelector(".panel-side");
+var tabs = document.querySelectorAll(".tabs");
+var contents = document.querySelectorAll(".content");
+var imageSide = document.querySelector(".image-side");
 panelSide.addEventListener("click", function (e) {
-    const target = e.target;
-    const id = target.dataset.id;
+  var targetEl = e.target;
+  var idEl = targetEl.dataset.id;
+  if (idEl) {
     tabs.forEach(function (tab) {
-        tab.classList.remove("active");
+      tab.classList.remove("active");
     });
-    target.classList.add("active");
+    targetEl.classList.add("active");
     contents.forEach(function (content) {
-        content.classList.remove("active");
+      content.classList.remove("active");
     });
+    var activeContent = document.getElementById(idEl);
+    activeContent.classList.add("active");
+  }
 });
