@@ -2,16 +2,23 @@
 A simple tab navigation component built with HTML, CSS, and TypeScript. Click on each tab to show its content.
 
 
+
+
+
 ## Demo
 * Clickable tabs
 * Active tab highlighting
 * Responsive design
 
 
+
+
 ## Tech
 * HTML
 * CSS
 * TypeScript
+ 
+
 
 
 
